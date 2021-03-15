@@ -1,4 +1,5 @@
 For 3/24 we will  need to do the following:
+
 **UI**
 * Build UI for viewing memory in hex
 * Build UI for viewing registers in hex
