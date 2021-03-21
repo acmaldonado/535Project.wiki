@@ -5,7 +5,7 @@ For 3/24 we will  need to do the following:
 * Build UI for viewing registers in hex
 * Build UI for disabling cache and pipeline features
 * Build UI for stepping through and running code
-* Build UI for loading, storing, and writing instructions
+* Build UI for loading, storing, and writing instructions -- Manuel
 
 **Registers**
 * Build register class -- Andy
@@ -16,9 +16,9 @@ For 3/24 we will  need to do the following:
 * Implement basic 5 stage pipeline -- Andy
 
 **Instructions**
-* Create ALU instructions
-* Create Load/Store instructions
-* Create Branch/Compare instructions
+* Create ALU instructions -- Manuel
+* Create Load/Store instructions -- Manuel
+* Create Branch/Compare instructions -- Manuel
 
 **Demo**
 * Write a simple looping program demonstration
