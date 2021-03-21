@@ -8,12 +8,12 @@ For 3/24 we will  need to do the following:
 * Build UI for loading, storing, and writing instructions
 
 **Registers**
-* Build register class
-* Implement ALU class
-* Create a general register bank
+* Build register class -- Andy
+* Implement ALU class -- Andy
+* Create a general register bank -- Andy
 
 **Pipeline**
-* Implement basic 5 stage pipeline
+* Implement basic 5 stage pipeline -- Andy
 
 **Instructions**
 * Create ALU instructions
